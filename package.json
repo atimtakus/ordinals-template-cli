@@ -1,0 +1,33 @@
+    {
+  "name": "ordinals-template-cli",
+  "version": "1.0.0",
+  "description": "CLI tool to create and update Ordinals generative art templates to newer versions",
+  "main": "index.js",
+  "bin": {
+    "ordinals-template": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ordinals",
+    "bitcoin",
+    "generative-art",
+    "template",
+    "cli",
+    "vite"
+  ],
+  "author": "Murat Atimtay",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atimtakus/ordinals-template-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/atimtakus/ordinals-template-cli/issues"
+  },
+  "homepage": "https://github.com/atimtakus/ordinals-template-cli#readme"
+}
